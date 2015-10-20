@@ -142,7 +142,9 @@ Deus ex machina, или Бог из машины
 
 Космический вестерн
 
-Короче, Склифософский!
+- [x] Короче, Склифософский!
+
+[1.5. Лекция](https://github.com/freeproduction/writers-tools/blob/master/writers_checklist.RU.md#15-Лекция)
 
 Б/У
 
