@@ -11,7 +11,8 @@ http://litcult.ru/blog/8362
 ### Лексика и синтаксис
 
 - [x] Диалог из "Бренды Старр"
-1.1. [Подвешенные диалоги (филактеры)](https://github.com/freeproduction/writers-tools/blob/master/writers_checklist.RU.md#11-Подвешенные-диалоги-филактеры)
+
+[1.1. Подвешенные диалоги (филактеры)](https://github.com/freeproduction/writers-tools/blob/master/writers_checklist.RU.md#11-Подвешенные-диалоги-филактеры)
 
 - [ ] Синдром "дюжего сыщика"
 
