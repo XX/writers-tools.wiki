@@ -14,7 +14,9 @@ http://litcult.ru/blog/8362
 
 [1.1. Подвешенные диалоги (филактеры)](https://github.com/freeproduction/writers-tools/blob/master/writers_checklist.RU.md#11-Подвешенные-диалоги-филактеры)
 
-- [ ] Синдром "дюжего сыщика"
+- [x] Синдром "дюжего сыщика"
+
+[3.1. Злоупотребление синонимами](https://github.com/freeproduction/writers-tools/blob/master/writers_checklist.RU.md#31-Злоупотребление-синонимами)
 
 - [ ] Этот сБРЕНДивший мир
 
